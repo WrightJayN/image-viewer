@@ -6,7 +6,7 @@ map.height = window.innerHeight;
 const img = new Image();
 img.src = 'unnamed.jpg';
 
-let viewport = {x:0, y:0, w:img.width, h:img.height};
+let viewport = {x:0, y:0, w:img.width/2, h:img.height/2};
 
 let isDragging = false;
 let lastX, lastY;
